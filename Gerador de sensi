@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Sensi FF 2026 🔥</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #ff3366;
+            text-shadow: 0 0 10px #ff3366;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(0,0,0,0.6);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(255, 51, 102, 0.5);
+        }
+        select, input, button {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 12px;
+            border: none;
+            font-size: 16px;
+        }
+        button {
+            background: #ff3366;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #ff6699;
+            transform: scale(1.05);
+        }
+        .resultado {
+            background: #0f3460;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            font-size: 18px;
+            line-height: 1.8;
+            text-align: left;
+            display: none;
+        }
+        .dica {
+            font-size: 14px;
+            color: #aaa;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔥 Gerador de Sensi FF 2026</h1>
+        <p>Crie sua sensibilidade xitada personalizada</p>
+
+        <label>Marca/Modelo do Celular:</label>
+        <select id="celular">
+            <option value="padrao">Escolha uma opção...</option>
+            <option value="samsung">Samsung (A54, S23, etc.)</option>
+            <option value="xiaomi">Xiaomi / Redmi / Poco</option>
+            <option value="motorola">Motorola (G84, Edge, etc.)</option>
+            <option value="realme">Realme / Oppo</option>
+            <option value="outro">Outro / Não sei</option>
+        </select>
+
+        <label>Quantos dedos você usa?</label>
+        <select id="dedos">
+            <option value="3">3 Dedos</option>
+            <option value="4">4 Dedos</option>
+            <option value="2">2 Dedos</option>
+        </select>
+
+        <label>Seu estilo de jogo:</label>
+        <select id="estilo">
+            <option value="rush">Rush / Agressivo (Xitado)</option>
+            <option value="equilibrado">Equilibrado</option>
+            <option value="defensivo">Defensivo / Camp</option>
+        </select>
+
+        <label>DPI (se usar):</label>
+        <input type="number" id="dpi" placeholder="Ex: 650" value="650">
+
+        <button onclick="gerarSensi()">Gerar Sensibilidade 🔥</button>
+
+        <div id="resultado" class="resultado"></div>
+
+        <p class="dica">
+            Teste sempre no Treinamento! Ajuste ±5-10 pontos se precisar.<br>
+            100% legalizado • Sem hack • Só prática + boa sensi
+        </p>
+    </div>
+
+    <script>
+        function gerarSensi() {
+            const celular = document.getElementById('celular').value;
+            const dedos = document.getElementById('dedos').value;
+            const estilo = document.getElementById('estilo').value;
+            const dpi = parseInt(document.getElementById('dpi').value) || 650;
+
+            let geral = 175;
+            let pv = 165;
+            let m2x = 175;
+            let m4x = 170;
+            let awm = 65;
+            let look = 60;
+
+            // Ajustes por celular (aproximado 2026)
+            if (celular === "samsung") {
+                geral = 180; pv = 170; m2x = 180; m4x = 175;
+            } else if (celular === "xiaomi") {
+                geral = 190; pv = 175; m2x = 185; m4x = 180;
+            } else if (celular === "motorola") {
+                geral = 170; pv = 160; m2x = 170; m4x = 165;
+            }
+
+            // Ajustes por estilo
+            if (estilo === "rush") {
+                geral += 15; pv += 10; m2x += 15; m4x += 10;
+            } else if (estilo === "defensivo") {
+                geral -= 20; pv -= 15; m2x -= 15; m4x -= 20;
+            }
+
+            // Ajuste leve por DPI
+            if (dpi > 800) {
+                geral = Math.max(140, geral - 10);
+            }
+
+            // Limites seguros
+            geral = Math.min(200, Math.max(100, geral));
+            pv = Math.min(190, Math.max(80, pv));
+
+            const resultado = document.getElementById('resultado');
+            resultado.style.display = 'block';
+            resultado.innerHTML = `
+                <strong>Sua Sensi Xitada Personalizada:</strong><br><br>
+                Geral: <strong>${geral}</strong><br>
+                Ponto Vermelho: <strong>${pv}</strong><br>
+                Mira 2x: <strong>${m2x}</strong><br>
+                Mira 4x: <strong>${m4x}</strong><br>
+                Mira AWM/Sniper: <strong>${awm}</strong><br>
+                Olhadinha: <strong>${look}</strong><br><br>
+                
+                <small>DPI sugerido: ${dpi} • Teste no Treinamento e ajuste se a mira passar da cabeça ou ficar lenta.</small>
+            `;
+        }
+    </script>
+</body>
+</html>
